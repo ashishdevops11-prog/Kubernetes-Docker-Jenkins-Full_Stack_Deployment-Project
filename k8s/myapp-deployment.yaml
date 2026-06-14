@@ -2,27 +2,24 @@ apiVersion: apps/v1
 kind: Deployment
 
 metadata:
-name: foodies-myapp
+  name: foodies-myapp
 
 spec:
-replicas: 2
+  replicas: 2
 
-selector:
-matchLabels:
-app: foodies-myapp
+  selector:
+    matchLabels:
+      app: foodies-myapp
 
-template:
-metadata:
-labels:
-app: foodies-myapp
+  template:
+    metadata:
+      labels:
+        app: foodies-myapp
 
-```
-spec:
-  containers:
-  - name: myapp
+    spec:
+      containers:
+        - name: myapp
+          image: ashish8791/foodies-myapp:latest
 
-    image: ashish8791/foodies-myapp:latest
-
-    ports:
-    - containerPort: 80
-```
+          ports:
+            - containerPort: 80
