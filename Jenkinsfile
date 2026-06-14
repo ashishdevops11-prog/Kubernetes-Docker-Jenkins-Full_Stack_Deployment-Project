@@ -6,9 +6,7 @@ pipeline {
         FRONTEND_IMAGE = "foodies-myapp"
         BACKEND_IMAGE = "foodies-backapp"
     }
-    tools { 
-        nodejs 'Node22' 
-        }
+
     stages {
 
         stage('Checkout') {
