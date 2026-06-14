@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== NAVBAR BASE ===== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px 28px;
+
+  /* glassmorphism like dashboards */
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+
+  color: white;
+}
+
+/* ===== LEFT LOGO ===== */
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #60a5fa; /* default blue accent (user theme) */
+}
+
+/* Restaurant override */
+.navbar.restaurant .logo {
+  color: #4ade80; /* green accent for restaurant */
+}
+
+/* ===== NAV LINKS ===== */
+.nav-links {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #e2e8f0;
+  font-size: 15px;
+  font-weight: 500;
+
+  padding: 8px 12px;
+  border-radius: 10px;
+
+  transition: all 0.3s ease;
+}
+
+/* hover effect matches dashboard cards */
+.nav-links a:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #60a5fa;
+}
+
+/* Restaurant hover color */
+.navbar.restaurant .nav-links a:hover {
+  color: #4ade80;
+}
+
+/* ===== RIGHT BUTTON ===== */
+.logout-btn {
+  padding: 8px 14px;
+  border-radius: 10px;
+
+  background: rgba(239, 68, 68, 0.9);
+  color: white;
+
+  text-decoration: none;
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,47 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+name: foodies-backapp
+
+spec:
+replicas: 2
+
+selector:
+matchLabels:
+app: foodies-backapp
+
+template:
+metadata:
+labels:
+app: foodies-backapp
+
+```
+spec:
+  containers:
+  - name: backapp
+
+    image: ashish8791/foodies-backapp:latest
+
+    ports:
+    - containerPort: 5000
+
+    env:
+    - name: PORT
+      value: "5000"
+
+    - name: DB_HOST
+      value: postgres
+
+    - name: DB_PORT
+      value: "5432"
+
+    - name: DB_USER
+      value: postgres
+
+    - name: DB_PASSWORD
+      value: postgres
+
+    - name: DB_NAME
+      value: foodies
+```

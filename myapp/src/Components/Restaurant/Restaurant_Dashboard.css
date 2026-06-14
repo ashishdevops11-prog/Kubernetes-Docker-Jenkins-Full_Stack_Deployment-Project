@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.restaurant-dashboard-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b,
+    #111827
+  );
+  color: white;
+}
+
+.restaurant-dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.restaurant-dashboard-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.restaurant-dashboard-header h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.restaurant-dashboard-header p {
+  color: #cbd5e1;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.manage-dishes-btn {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 12px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.manage-dishes-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.orders-section {
+  margin-bottom: 45px;
+}
+
+.orders-section h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.orders-section h2.pending {
+  color: #facc15;
+}
+
+.orders-section h2.confirmed {
+  color: #4ade80;
+}
+
+.orders-section h2.preparing {
+  color: #38bdf8;
+}
+
+.orders-section h2.rejected {
+  color: #f87171;
+}
+
+.orders-section h2.delivery {
+  color: #c084fc;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.orders-table thead {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.orders-table th {
+  padding: 18px;
+  text-align: left;
+  color: #e2e8f0;
+}
+
+.orders-table td {
+  padding: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.orders-table tbody tr {
+  transition: 0.3s ease;
+}
+
+.orders-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.view-details-btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.view-details-btn:hover {
+  background: #1d4ed8;
+}
+
+.empty-orders {
+  color: #cbd5e1;
+  font-size: 16px;
+  padding: 20px 0;
+}
+
+@media (max-width: 768px) {
+  .restaurant-dashboard-header h1 {
+    font-size: 34px;
+  }
+
+  .orders-section h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .restaurant-dashboard-page {
+    padding: 25px 12px;
+  }
+
+  .restaurant-dashboard-header h1 {
+    font-size: 28px;
+  }
+
+  .table-wrapper {
+    padding: 12px;
+  }
+}

@@ -1,0 +1,43 @@
+services:
+
+  db:
+    image: postgres:16
+    container_name: foodies-db
+
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: mypass
+      POSTGRES_DB: foodies
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  backend:
+    build:
+      context: ./backapp
+
+    container_name: foodies-api
+
+    ports:
+      - "5000:5000"
+
+    depends_on:
+      - db
+
+  frontend:
+    build:
+      context: ./myapp
+
+    container_name: foodies-ui
+
+    ports:
+      - "80:80"
+
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:

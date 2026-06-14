@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.restaurant-dishes-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b,
+    #111827
+  );
+  color: white;
+}
+
+.restaurant-dishes-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.restaurant-dishes-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.restaurant-dishes-header h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.restaurant-dishes-header p {
+  color: #cbd5e1;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 12px 20px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.primary-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.primary-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.secondary-btn {
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.secondary-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.dishes-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.dishes-table thead {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.dishes-table th {
+  padding: 18px;
+  text-align: left;
+  color: #e2e8f0;
+}
+
+.dishes-table td {
+  padding: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.dishes-table tbody tr {
+  transition: 0.3s ease;
+}
+
+.dishes-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.empty-text {
+  text-align: center;
+  padding: 30px;
+  color: #cbd5e1;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .restaurant-dishes-header h1 {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 480px) {
+  .restaurant-dishes-page {
+    padding: 25px 12px;
+  }
+
+  .restaurant-dishes-header h1 {
+    font-size: 28px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}
