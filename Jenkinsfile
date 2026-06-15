@@ -32,14 +32,6 @@ pipeline {
             }
         }
 
-        stage('Docker Build') {
-            steps {
-                sh """
-                    docker build -t ${DOCKER_USER}/${FRONTEND_IMAGE}:${BUILD_NUMBER} ./myapp
-                    docker build -t ${DOCKER_USER}/${BACKEND_IMAGE}:${BUILD_NUMBER} ./backapp
-                """
-            }
-        }
 
         stage('Docker Login') {
             steps {
