@@ -56,6 +56,12 @@ pipeline {
                 }
             }
         }
+        stage('Docker Build') {
+           steps {
+              sh "docker build -t ashish8791/foodies-myapp:${BUILD_NUMBER} ./myapp"
+              sh "docker build -t ashish8791/foodies-backapp:${BUILD_NUMBER} ./backapp"
+            }
+         }
 
         stage('Push Images') {
             steps {
